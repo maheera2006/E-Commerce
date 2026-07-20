@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA // Enterprise E-Commerce Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#/" class="logo">AURA<span class="brand-sub">Store</span></a>
+      
+      <div class="search-box">
+        <input type="text" id="global-search" placeholder="Search for products, categories, brands..." />
+      </div>
+
+      <nav class="nav-links">
+        <a href="#/" class="nav-item" data-page="/">Home</a>
+        <a href="#/categories" class="nav-item" data-page="/categories">Categories</a>
+        <a href="#/orders" class="nav-item" data-page="/orders">My Orders</a>
+        <a href="#/help" class="nav-item" data-page="/help">Help</a>
+        <a href="#/settings" class="nav-item" data-page="/settings">Settings</a>
+        <a href="#/profile" class="nav-item" data-page="/profile" id="nav-auth-link">👤 Profile</a>
+        <a href="#/cart" class="nav-item cart-btn" data-page="/cart">
+          <span>🛒 Cart</span>
+          <span id="cart-count" class="badge">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Category Quick Links Bar -->
+  <div class="category-strip">
+    <a href="#/category/electronics">📱 Electronics</a>
+    <a href="#/category/fashion">👗 Fashion</a>
+    <a href="#/category/beauty">💄 Beauty & Personal Care</a>
+    <a href="#/category/home">🏠 Home & Living</a>
+    <a href="#/category/footwear">👟 Footwear</a>
+    <a href="#/category/sports">⚽ Sports & Fitness</a>
+    <a href="#/categories">📁 All Categories</a>
+  </div>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="toast hidden">Added to Bag</div>
+
+  <!-- Main Multi-Page Container -->
+  <main id="app" class="main-content"></main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 AURA E-Commerce Platform. Capstone Project Architecture.</p>
+      <div class="footer-links">
+        <a href="#/categories">Categories</a>
+        <a href="#/orders">My Orders</a>
+        <a href="#/help">Help & Support</a>
+        <a href="#/settings">Settings</a>
+        <a href="#/profile">Account Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
